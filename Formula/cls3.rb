@@ -5,20 +5,20 @@
 class Cls3 < Formula
   desc "cls3"
   homepage "https://github.com/go-to-k/cls3"
-  version "0.33.0"
+  version "0.33.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/go-to-k/cls3/releases/download/v0.33.0/cls3_0.33.0_Darwin_x86_64.tar.gz"
-      sha256 "719fbc22b4f44e6b661e4e9aa494ad42bc368a250172483cd279886794af8a20"
+      url "https://github.com/go-to-k/cls3/releases/download/v0.33.1/cls3_0.33.1_Darwin_x86_64.tar.gz"
+      sha256 "4e417320c6105b4feb89287dec22b71df9e7f6a4aa579201a048b778746c70ec"
 
       define_method(:install) do
         bin.install "cls3"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/go-to-k/cls3/releases/download/v0.33.0/cls3_0.33.0_Darwin_arm64.tar.gz"
-      sha256 "fd180e021b5e4c278e741def5cf77a8d826e1f612acc487ae0965d1b0044067e"
+      url "https://github.com/go-to-k/cls3/releases/download/v0.33.1/cls3_0.33.1_Darwin_arm64.tar.gz"
+      sha256 "e84b6e3d5dbdc193217de7b3390698b0bbf14b0b8ed5ffaf10f0fc93d5a53bc9"
 
       define_method(:install) do
         bin.install "cls3"
@@ -28,15 +28,15 @@ class Cls3 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/go-to-k/cls3/releases/download/v0.33.0/cls3_0.33.0_Linux_x86_64.tar.gz"
-      sha256 "42111c23e9c3a1ff65b0b4c3f16608dc689296bdb7d47c707709daa16b0241fd"
+      url "https://github.com/go-to-k/cls3/releases/download/v0.33.1/cls3_0.33.1_Linux_x86_64.tar.gz"
+      sha256 "23e28fb5678ffb58deaf135f5df707bef79d8a920d5ab45a941270c1f9467a33"
       define_method(:install) do
         bin.install "cls3"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/go-to-k/cls3/releases/download/v0.33.0/cls3_0.33.0_Linux_arm64.tar.gz"
-      sha256 "482a337265cc1b594aefe54ae0718d4c01b63468ebff39e11bfc6bc609222c48"
+      url "https://github.com/go-to-k/cls3/releases/download/v0.33.1/cls3_0.33.1_Linux_arm64.tar.gz"
+      sha256 "84ab3b024742a1c5e0aad78dd97f9f7108bdebe5a3a9bd81b15d949ad69ae829"
       define_method(:install) do
         bin.install "cls3"
       end
